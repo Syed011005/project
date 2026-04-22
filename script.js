@@ -288,7 +288,7 @@ function initChatbot() {
     if (q.includes('price') || q.includes('cost') || q.includes('rate') || q.includes('how much'))
       return { text: 'Pricing varies by brand and model. We offer competitive prices and can match quotes. Visit us or WhatsApp for the latest pricing and offers!', quickReplies: ['WhatsApp for price', 'Financing options'] };
     if (q.includes('whatsapp for price'))
-      { window.open(`https://wa.me/${WA_NUMBER}?text=Hi%2C%20please%20share%20the%20latest%20price%20list`, '_blank'); return { text: 'Opening WhatsApp with your query...' }; }
+      { window.open(`https://wa.me/${6366631382}?text=Hi%2C%20please%20share%20the%20latest%20price%20list`, '_blank'); return { text: 'Opening WhatsApp with your query...' }; }
     return { text: "I'm not sure about that, but our team will help! You can WhatsApp us at +91 63666 31382 or send an enquiry through the form.", quickReplies: ['WhatsApp enquiry', 'Send enquiry form', 'Browse products'] };
   }
 }
