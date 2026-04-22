@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Send Enquiry | K2 Electro World</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <img src="logo.jpg" alt="K2 Electro World logo" class="brand-logo">
+      <span>K2 ELECTRO WORLD</span>
+    </a>
+    <nav id="main-nav" class="nav">
+      <a href="index.html">Home</a>
+      <a href="index.html#products">Categories</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <button id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="main-nav">☰</button>
+  </div>
+</header>
+
+<div class="enquiry-page">
+  <div class="enquiry-card">
+    <div class="breadcrumb">
+      <a href="index.html">Home</a>
+      <span>›</span>
+      <span>Send Enquiry</span>
+    </div>
+    <br>
+    <h2>Send an Enquiry</h2>
+    <p class="sub">We'll get back to you as soon as possible. Or WhatsApp us for instant replies!</p>
+
+    <a class="btn whatsapp-btn" href="https://wa.me/916366631382" target="_blank" style="margin-bottom:1.2rem;display:inline-flex;">
+      💬 Quick Enquiry on WhatsApp
+    </a>
+
+    <div style="display:flex;align-items:center;gap:10px;margin-bottom:1.2rem;">
+      <div style="flex:1;height:1px;background:rgba(0,87,184,0.1)"></div>
+      <span style="font-size:12px;color:var(--muted)">or fill the form below</span>
+      <div style="flex:1;height:1px;background:rgba(0,87,184,0.1)"></div>
+    </div>
+
+    <form method="POST" action="save_enquiry.php" id="enquiry-form">
+      <div class="form-group">
+        <label for="name">Your Name *</label>
+        <input type="text" id="name" name="name" placeholder="Full name" required>
+      </div>
+      <div class="form-group">
+        <label for="phone">Phone Number *</label>
+        <input type="tel" id="phone" name="phone" placeholder="+91 XXXXX XXXXX" required>
+      </div>
+      <div class="form-group">
+        <label for="email">Email (optional)</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com">
+      </div>
+      <div class="form-group">
+        <label for="product">Product Category</label>
+        <select id="product" name="product">
+          <option value="">Select a product category</option>
+          <option value="Television">Television</option>
+          <option value="Refrigerator">Refrigerator</option>
+          <option value="Air Conditioner">Air Conditioner</option>
+          <option value="Washing Machine">Washing Machine</option>
+          <option value="Kitchen Appliance">Kitchen Appliance</option>
+          <option value="Small Appliance">Small Appliance</option>
+          <option value="Other">Other</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="message">Message / Requirements</label>
+        <textarea id="message" name="message" placeholder="Tell us what you're looking for — brand preference, budget, size, etc."></textarea>
+      </div>
+      <button type="submit" class="btn form-submit">📤 Submit Enquiry</button>
+    </form>
+
+    <p style="text-align:center;margin-top:1rem;font-size:12px;color:var(--muted)">
+      💳 Easy EMI via Bajaj · TVS Credit · Pune Finance
+    </p>
+  </div>
+</div>
+
+<script src="script.js" defer></script>
+</body>
+</html>
